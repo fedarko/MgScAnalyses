@@ -1,5 +1,4 @@
 #! /usr/bin/env bash
-# Uses ImageMagick's "montage" utility to tile 4 screenshots together nicely
 
 OUTFILE=fig-patterns.png
 
