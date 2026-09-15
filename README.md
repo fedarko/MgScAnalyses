@@ -31,13 +31,11 @@ Unicycler assembly of _Bacteroides fragilis_ strain BFO17.
   graph used is in the `BFO17_assembly_stages.zip` archive, at
   `3alldata_filt_with_canucorr/BFO17_3alldata_filt_with_canucorr_001_best_spades_graph.gfa`
 
-#### Notes
+- **Note:** This GFA file includes `LB:z` and `CL:z` tags that GfaViz does not recognize,
+  which causes it to crash.
 
-This GFA file includes `LB:z` and `CL:z` tags that GfaViz does not recognize,
-which causes it to crash.
-
-So, the benchmarking code in this repository includes some code that produces an alternate
-version of this graph with these tags removed (stored in the `data/` directory as `BFO17-cleaned.gfa`).
+  So, the benchmarking code in this repository includes some code that produces an alternate
+  version of this graph with these tags removed (stored in the `data/` directory as `BFO17-cleaned.gfa`).
 
 
 ### 2. `HG002.assembly.homopolymer-compressed.add_telo.noseq.gfa`
