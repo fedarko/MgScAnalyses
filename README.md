@@ -23,7 +23,7 @@ Of the 5 GFA files used in the paper:
 
 ### 1. `BFO17_3alldata_filt_with_canucorr_001_best_spades_graph.gfa`
 
-Unicycler assembly of _Bacteroides fragilis_ strain BFO17.
+SPAdes / Unicycler assembly of _Bacteroides fragilis_ strain BFO17.
 
 - **Citation:** [Sydenham et al. 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6927303/)
 
