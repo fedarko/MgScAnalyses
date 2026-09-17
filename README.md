@@ -54,7 +54,7 @@ hifiasm-meta assembly of an ATCC mock community (MSA-1003).
 - **Citation:** [Feng et al. 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9343089/) (assembly) and
   [Hon et al. 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7673114/) (data)
 
-- **You can download this from:** [hifiasm-meta's Zenodo dataset here](https://zenodo.org/records/6330282)
+- **You can download this from:** [hifiasm-meta's Zenodo dataset here](https://zenodo.org/records/6330282) (make sure to `gunzip` it after downloading)
 
 
 ### 4. `chicken.metaflye.gfa`
@@ -64,7 +64,7 @@ metaFlye assembly of a chicken gut metagenome.
 - **Citation:** [Feng et al. 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9343089/) (assembly) and
   [Zhang/Jiang/Yang et al. 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9673493/) (superset of the data used in this assembly)
 
-- **You can download this from:** [hifiasm-meta's Zenodo dataset here](https://zenodo.org/records/6330282)
+- **You can download this from:** [hifiasm-meta's Zenodo dataset here](https://zenodo.org/records/6330282) (make sure to `gunzip` it after downloading)
 
 
 ### 5. `sharon.gfa`
