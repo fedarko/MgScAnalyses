@@ -77,6 +77,9 @@ metaSPAdes coassembly of infant gut metagenome samples.
   graph used is in the `Sharon (Co-assembly) dataset and binning results` dataset, as
   `assembly_graph_with_scaffolds.gfa`.
 
+- **Corresponding sequence data:** also included in `data/` as `sharon.fa`. This is just the same
+  sequence data that was in the GFA file.
+
 ## Figures (`figures/`)
 
 Contains exported screenshots and scripts used to create figures in the paper.
